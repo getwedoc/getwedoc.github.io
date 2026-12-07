@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WeDoc 2.6 — Unified Offline &amp; LAN Collaborative Wiki, Knowledge Graph &amp; Private AI + MCP</title>
+    <title>WeDoc — Offline &amp; LAN Collaborative Wiki, Knowledge Graph, Edge Browser &amp; Private AI</title>
     <meta
       name="description"
-      content="WeDoc 2.6 is one unified macOS collaborative wiki built on Docmost — runs 100% offline with zero Docker, shares live over local Wi-Fi with a QR code, and includes Visual Knowledge Graph, full-fill colored folders, and Private AI (Ollama, Gemini, Claude, OpenAI) + MCP."
+      content="WeDoc is a free, open-source offline-first collaborative wiki and workspace built on Docmost. Runs 100% locally with zero Docker, shares live over Wi-Fi LAN with QR code, and includes Visual Knowledge Graph, multi-tab Edge Browser, AI Image Studio, and Private AI (Ollama, Gemini, Claude, OpenAI) + MCP for macOS, Windows (Microsoft Store), and Linux."
     />
     <meta
       name="keywords"
-      content="WeDoc, offline wiki macOS, Docmost desktop app, zero docker wiki, local LAN collaboration, knowledge graph, private AI MCP, open source knowledge base, self-hosted documentation"
+      content="WeDoc, offline wiki, collaborative wiki desktop app, Notion alternative offline, Confluence alternative open source, Obsidian alternative wiki, Docmost desktop app, zero docker wiki, local LAN collaboration, visual knowledge graph, private AI workspace, Ollama MCP wiki, Windows offline wiki, Microsoft Store wiki app, macOS offline wiki, Linux knowledge base"
     />
     <meta name="author" content="WeDoc" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -27,10 +27,10 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="WeDoc" />
-    <meta property="og:title" content="WeDoc 2.6 — One Unified Offline &amp; Online Collaborative Wiki" />
+    <meta property="og:title" content="WeDoc — Offline &amp; LAN Collaborative Wiki, Knowledge Graph &amp; Private AI" />
     <meta
       property="og:description"
-      content="Double-click to launch full Docmost offline with zero Docker. Built-in Visual Knowledge Graph, full-fill colored folders, Private AI + MCP, and instant Wi-Fi co-editing."
+      content="Open-source offline-first wiki with zero Docker. Includes Visual Knowledge Graph, multi-tab Edge Browser, AI Image Studio, Private AI + MCP, and instant Wi-Fi co-editing."
     />
     <meta property="og:url" content="https://getwedoc.github.io/" />
     <meta property="og:image" content="https://getwedoc.github.io/assets/og-image.png" />
@@ -42,10 +42,10 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="WeDoc 2.6 — Unified Offline &amp; LAN Collaborative Wiki" />
+    <meta name="twitter:title" content="WeDoc — Offline &amp; LAN Collaborative Wiki + Private AI" />
     <meta
       name="twitter:description"
-      content="Zero Docker. One unified app for offline macOS, local Wi-Fi collaboration, and remote team servers. Built on Docmost."
+      content="Zero Docker. Free open-source collaborative wiki with Visual Knowledge Graph, multi-tab Edge Browser, AI Image Studio, Private AI + MCP, and live Wi-Fi co-editing."
     />
     <meta name="twitter:image" content="https://getwedoc.github.io/assets/og-image.png" />
     <meta name="twitter:image:alt" content="WeDoc desktop app and knowledge base" />
@@ -69,16 +69,27 @@
           {
             "@type": "SoftwareApplication",
             "@id": "https://getwedoc.github.io/#software",
-            "name": "WeDoc Desktop",
+            "name": "WeDoc",
+            "alternateName": "WeDoc Desktop",
             "applicationCategory": "ProductivityApplication",
-            "operatingSystem": "macOS 12+ (Apple Silicon & Intel)",
+            "applicationSubCategory": "Wiki & Knowledge Base",
+            "operatingSystem": "macOS 12+ (Apple Silicon & Intel), Windows 10/11 (x64, Microsoft Store & Installer), Linux (AppImage & deb)",
             "softwareVersion": "2.6.6",
             "license": "https://www.gnu.org/licenses/agpl-3.0.en.html",
             "url": "https://getwedoc.github.io/",
             "downloadUrl": "https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-arm64.dmg",
             "installUrl": "https://github.com/getwedoc/wedoc/releases/tag/v2.6.6",
             "image": "https://getwedoc.github.io/assets/og-image.png",
-            "description": "One unified macOS desktop app powered by Docmost: runs 100% offline with zero Docker via embedded PostgreSQL and Redis, supports live Wi-Fi LAN collaboration with QR code sharing, Visual Knowledge Graph, full-fill colored folders, and Private AI + MCP.",
+            "description": "Free open-source offline-first collaborative wiki and workspace built on Docmost. Runs 100% locally with zero Docker via embedded PostgreSQL and Redis, supports live Wi-Fi LAN collaboration with QR code sharing, Visual Knowledge Graph, multi-tab Edge Browser, AI Image Studio with crop-to-page, and Private AI (Ollama, Gemini, Claude, OpenAI) + MCP.",
+            "featureList": [
+              "100% Offline Desktop Wiki with Zero Docker (Embedded PostgreSQL + Redis)",
+              "Live Local Wi-Fi LAN Collaboration with QR Code Sharing and Real-Time Cursors",
+              "Interactive Visual Knowledge Graph for Backlinks and Page Connections",
+              "Private AI Co-Pilot supporting Local Ollama, Gemini, Claude, OpenAI, and MCP Tools",
+              "Multi-Tab Docked Edge Browser with Deep Web Research and Page Capture",
+              "Verified Web Image Search, AI Image Generation, and Crop-to-Page Studio",
+              "Full-Fill Colored Workspace Folders, Pro Black / Pro White Themes, and Rich Diagrams (Mermaid, Draw.io, Excalidraw)"
+            ],
             "offers": {
               "@type": "Offer",
               "price": "0",
@@ -121,6 +132,14 @@
                 "acceptedAnswer": {
                   "@type": "Answer",
                   "text": "Yes. WeDoc is distributed under the GNU AGPL-3.0 open-source license and built on top of Docmost."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does WeDoc collect telemetry or require a cloud account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. WeDoc stores all workspace pages, images, and history locally on your device with zero analytics or telemetry. See the full Privacy Policy at https://getwedoc.github.io/privacy.html."
                 }
               }
             ]
@@ -894,6 +913,7 @@ docker compose up -d --build
         <div class="footer-links">
           <a href="https://github.com/getwedoc/wedoc" target="_blank" rel="noopener">GitHub</a>
           <a href="https://github.com/getwedoc/wedoc/releases" target="_blank" rel="noopener">Releases</a>
+          <a href="privacy.html">Privacy Policy</a>
           <a href="https://github.com/getwedoc/wedoc/blob/main/NOTICE.md" target="_blank" rel="noopener">License &amp; Notice</a>
         </div>
       </div>
