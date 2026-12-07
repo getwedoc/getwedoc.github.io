@@ -627,37 +627,38 @@
     <main>
       <section class="hero" style="border-top: none">
         <div class="container">
-          <img class="hero-icon" src="assets/app-icon-512x512.png" alt="WeDoc macOS Application Icon" />
-          <div class="badge">WeDoc 2.6.6 · Unified Offline &amp; Online App · Zero Docker Required</div>
+          <img class="hero-icon" src="assets/app-icon-512x512.png" alt="WeDoc Application Icon" />
+          <div class="badge">WeDoc 2.6.6 · Windows, macOS &amp; Linux · Zero Docker Required</div>
           <h1>One collaborative wiki for offline focus, Wi-Fi teams, and self-hosted servers.</h1>
           <p class="hero-sub">
-            Built directly on Docmost — packaged into a single native macOS desktop app with an embedded PostgreSQL and Redis runtime. Double-click to write offline, share a QR code for instant local Wi-Fi co-editing, or connect to any remote team server.
+            Built directly on Docmost — packaged into a single native desktop app for Windows, macOS, and Linux with an embedded PostgreSQL and Redis runtime. Double-click to write offline, share a QR code for instant local Wi-Fi co-editing, or connect to any remote team server.
           </p>
 
           <div class="hero-cta">
             <a
               class="btn btn-primary btn-lg"
+              href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-x64.exe"
+            >
+              Download for Windows
+            </a>
+            <a
+              class="btn btn-primary btn-lg"
               href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-arm64.dmg"
             >
-              Download for Apple Silicon (M1–M4)
+              Download for macOS
             </a>
             <a
               class="btn btn-lg"
-              href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6.dmg"
+              href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-x86_64.AppImage"
             >
-              Download for Intel Mac
+              Download for Linux
             </a>
-            <a
-              class="btn btn-lg"
-              href="https://github.com/getwedoc/wedoc"
-              target="_blank"
-              rel="noopener"
-            >
-              View Source on GitHub
+            <a class="btn btn-lg" href="#downloads">
+              All Installers &amp; Store
             </a>
           </div>
           <div class="hero-meta">
-            Free &amp; open source (AGPL-3.0) · Pro Black &amp; Pro White · WeDoc Cloud coming in v3.0
+            Free &amp; open source (AGPL-3.0) · Windows 10/11, macOS 12+, Linux x64 · Zero telemetry
           </div>
 
           <div class="folder-strip" aria-label="Full-fill colored folder examples">
@@ -695,7 +696,7 @@
           <div class="section-eyebrow">Unified Architecture</div>
           <h2>Everything you love about Docmost — without touching Docker.</h2>
           <p class="section-lead">
-            No separate stripped-down offline editor. WeDoc runs the real collaborative engine locally on your Mac and connects seamlessly to remote team servers whenever you need them.
+            No separate stripped-down offline editor. WeDoc runs the real collaborative engine locally on Windows, macOS, and Linux and connects seamlessly to remote team servers whenever you need them.
           </p>
 
           <div class="grid-3">
@@ -708,7 +709,7 @@
               </div>
               <h3>Zero-Docker Offline Engine</h3>
               <p>
-                Embedded PostgreSQL 17 and Redis 7 launch automatically inside WeDoc.app with zero login wall. Choose any folder on your Mac (defaults to ~/Documents/WeDoc) to store your workspace and readable Markdown mirrors.
+                Embedded PostgreSQL 17 and Redis 7 launch automatically inside WeDoc Desktop with zero login wall. Choose any folder on your computer (defaults to Documents/WeDoc Workspaces) to store your workspace and readable Markdown mirrors.
               </p>
             </article>
 
@@ -816,44 +817,99 @@
 
       <section id="downloads">
         <div class="container">
-          <div class="section-eyebrow">macOS Downloads</div>
+          <div class="section-eyebrow">Cross-Platform Downloads</div>
           <h2>Download WeDoc Desktop v2.6.6</h2>
           <p class="section-lead">
-            Drag WeDoc to Applications and open it. Because this open-source build is not Apple-notarized yet, right-click WeDoc and select Open on first launch (or clear quarantine via Terminal).
+            Every platform build bundles its own standalone PostgreSQL 17, Redis 7.4, and WeDoc server, verified by automated live startup smoke tests before release.
           </p>
 
-          <div class="grid-2">
+          <div class="grid-3">
             <div class="card download-card">
               <div>
-                <h3>Apple Silicon (M1, M2, M3, M4)</h3>
-                <p>Native arm64 build with bundled arm64 PostgreSQL 17, Redis 7, and WeDoc engine.</p>
+                <h3>Windows (10 / 11 x64)</h3>
+                <p>Full offline desktop installer plus Microsoft Store package (WeDoc Workspace · Store ID 9NM4SCWGDJVM).</p>
               </div>
-              <div class="download-meta">WeDoc-2.6.6-arm64.dmg · macOS 12+</div>
+              <div class="download-meta">WeDoc-2.6.6-x64.exe (247 MB) · MSIX/APPX (334 MB)</div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px">
+                <a
+                  class="btn btn-primary"
+                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-x64.exe"
+                >
+                  Download Installer (.exe)
+                </a>
+                <a
+                  class="btn"
+                  href="https://apps.microsoft.com/detail/9NM4SCWGDJVM"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Microsoft Store
+                </a>
+                <a
+                  class="btn"
+                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-Workspace-2.6.6-x64.appx"
+                >
+                  Store Package (.appx)
+                </a>
+              </div>
+            </div>
+
+            <div class="card download-card">
               <div>
+                <h3>macOS (12+ Apple Silicon &amp; Intel)</h3>
+                <p>Native arm64 and x64 builds with bundled PostgreSQL 17, Redis 7, and WeDoc engine. Right-click -&gt; Open on first launch.</p>
+              </div>
+              <div class="download-meta">arm64.dmg (222 MB) · Intel .dmg (226 MB)</div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px">
                 <a
                   class="btn btn-primary"
                   href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-arm64.dmg"
                 >
-                  Download Apple Silicon DMG
+                  Apple Silicon (M1–M4)
+                </a>
+                <a
+                  class="btn"
+                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6.dmg"
+                >
+                  Intel Mac (x64)
                 </a>
               </div>
             </div>
 
             <div class="card download-card">
               <div>
-                <h3>Intel Mac (x64)</h3>
-                <p>Native x86_64 build with bundled x64 PostgreSQL 17, Redis 7, and WeDoc engine.</p>
+                <h3>Linux (x64 AppImage &amp; DEB)</h3>
+                <p>Self-contained standalone PostgreSQL 17.4 + Redis 7.4 with zero distro library mismatches across Ubuntu, Debian, Fedora, and Arch.</p>
               </div>
-              <div class="download-meta">WeDoc-2.6.6.dmg · macOS 12+</div>
-              <div>
+              <div class="download-meta">x86_64.AppImage (245 MB) · amd64.deb (170 MB)</div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px">
                 <a
                   class="btn btn-primary"
-                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6.dmg"
+                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-x86_64.AppImage"
                 >
-                  Download Intel Mac DMG
+                  Download AppImage
+                </a>
+                <a
+                  class="btn"
+                  href="https://github.com/getwedoc/wedoc/releases/download/v2.6.6/WeDoc-2.6.6-amd64.deb"
+                >
+                  Download .deb
                 </a>
               </div>
             </div>
+          </div>
+
+          <div class="hero-meta" style="margin-top: 22px; text-align: left">
+            Verify integrity via
+            <a
+              href="https://github.com/getwedoc/wedoc/releases/tag/v2.6.6"
+              target="_blank"
+              rel="noopener"
+              style="text-decoration: underline"
+            >
+              GitHub Releases v2.6.6 &amp; SHA256SUMS
+            </a>
+            · Zero telemetry (<a href="privacy.html" style="text-decoration: underline">Privacy Policy</a>).
           </div>
         </div>
       </section>
